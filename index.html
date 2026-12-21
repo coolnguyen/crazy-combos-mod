@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+    <title>Crazy Combos</title>
+    <link rel="stylesheet" href="src/game/godmode.css">
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background: #0a0a0e;
+            overflow: hidden;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            touch-action: none;
+        }
+
+        *,
+        *::before,
+        *::after {
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+            -webkit-tap-highlight-color: transparent;
+            -webkit-touch-callout: none;
+        }
+
+        canvas:focus,
+        canvas:focus-visible,
+        #game:focus,
+        #game:focus-visible {
+            outline: none;
+        }
+
+        #game {
+            touch-action: none;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            background: #0a0a0e;
+            cursor: none;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="game" width="1920" height="1080"></canvas>
+
+    <script type="module" src="src/main.js"></script>
+
+
+</body>
+
+</html>
